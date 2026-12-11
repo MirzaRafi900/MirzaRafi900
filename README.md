@@ -13,7 +13,7 @@
 ## Current Academic Status
 
 - MSc in Data Science and Analytics
-- Current CGPA: 3.75
+- Current CGPA: 3.87
 - Expected Graduation: February 2027 (Update if needed)
 
 ---
